@@ -1,0 +1,20 @@
+{
+  "name": "a4x",
+  "package": "a4x-orchestration",
+  "version": "1.0.0",
+  "title": "مكتبة a4x للغة APL",
+  "description": "مكتبة a4x للغة APL. كلمات عربية للغة APL تلف حزمة a4x.",
+  "entry": "a4x_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "a4x-orchestration"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "a4x"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-a4x"
+}
